@@ -1,0 +1,4 @@
+{"bot": "clockwork-speed", "opponent": "work/baselines/clockwork.py", "position": 253, "white": true, "budget": 0.25, "score": 1.0, "result": "1-0", "reason": "checkmate", "plies": 45, "error": "", "max_seconds": 0.17559912498109043}
+{"bot": "clockwork-speed", "opponent": "work/baselines/clockwork.py", "position": 253, "white": false, "budget": 0.25, "score": 1.0, "result": "0-1", "reason": "checkmate", "plies": 112, "error": "", "max_seconds": 0.17618124990258366}
+{"bot": "clockwork-speed", "opponent": "work/baselines/clockwork.py", "position": 684, "white": true, "budget": 0.25, "score": 0.0, "result": "0-1", "reason": "checkmate", "plies": 108, "error": "", "max_seconds": 0.17728104104753584}
+{"bot": "clockwork-speed", "opponent": "work/baselines/clockwork.py", "position": 684, "white": false, "budget": 0.25, "score": 0.0, "result": "1-0", "reason": "checkmate", "plies": 81, "error": "", "max_seconds": 0.17597325006499887}

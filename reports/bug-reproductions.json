@@ -1,0 +1,12 @@
+[
+  {
+    "version": "original",
+    "checkmate_at_qdepth4_score": -1091,
+    "white_has_given_two_checks_adjustment": -260
+  },
+  {
+    "version": "revised",
+    "checkmate_at_qdepth4_score": -99995,
+    "white_has_given_two_checks_adjustment": 260
+  }
+]

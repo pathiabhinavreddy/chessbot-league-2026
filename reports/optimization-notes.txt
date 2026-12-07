@@ -1,0 +1,19 @@
+Attack-feature optimization
+
+Compared the original per-square attacker queries with the attack-union version
+on legal random positions from 20 seeded Chess960 games (up to 100 plies each).
+All three feature values matched exactly on every tested position.
+
+Microbenchmark on the sampled positions (10 repetitions):
+  Original feature routine: 0.0287 seconds
+  Attack-union routine:      0.0140 seconds
+This measures just the feature routine, not whole-search strength or speed.
+
+Other performance changes under evaluation:
+- Bounded static-evaluation cache, keyed by board state and the three learned
+  weights, so changing weights cannot reuse an incompatible evaluation.
+- Clockwork: conservative delta pruning, reverse-futility pruning at shallow
+  non-PV nodes, and a bounded check extension near the root.
+- Challenger: incremental repetition counts and a draw-history fingerprint,
+  replacing repeated full-history scans and long tuples of moves in score keys.
+- Both retain the larger timing reserve. No GC disabling was introduced.

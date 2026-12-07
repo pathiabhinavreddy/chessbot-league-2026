@@ -1,0 +1,60 @@
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "clockwork-cached"]
+[Black "baselines"]
+[Result "1-0"]
+[FEN "nqrbbnkr/pppppppp/8/8/8/8/PPPPPPPP/NQRBBNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "121"]
+
+1. Ne3 Ne6 2. Nb3 d6 3. c3 c5 4. Bc2 Nb6 5. Be4 Nf4 6. Kf1 e5 7. g3 Ne6 8. d3 Bc6 9. Nd2 d5 10. Bf3 Be7 11. Kg1 a5 12. Nf5 Bg5 13. h4 Bf6 14. e4 d4 15. Qc2 g6 16. Nh6+ Kf8 17. Ng4 Ba4 18. b3 dxc3 19. Qxc3 c4 20. dxc4 Nxc4 21. Nxc4 Rxc4 22. bxc4 Kg7 23. Qa3 Nd4 24. Nxf6 Kxf6 25. Bxa5 Nxf3+ 26. Qxf3+ Kg7 27. h5 h6 28. hxg6 fxg6 29. Qe3 h5 30. f4 Rf8 31. Bc3 Re8 32. Qc5 Kf6 33. Rf1 Qd8 34. Bxe5+ Kf7 35. Qd5+ Qxd5 36. cxd5 Bc2 37. Re1 Ra8 38. Rh2 Bd3 39. d6 Ke6 40. Re3 Bc4 41. a3 b5 42. Rd2 Rd8 43. Kf2 g5 44. Kf3 h4 45. gxh4 gxh4 46. Kg4 Re8 47. Kxh4 Kd7 48. Bf6 Be6 49. e5 Rc8 50. Rg2 Rc5 51. Rg7+ Kc8 52. Re7 Bf5 53. e6 Rd5 54. d7+ Kc7 55. Rf7 Rxd7 56. Be5+ Kc8 57. Rc3+ Kb7 58. exd7 Bxd7 59. f5 Ka6 60. Rxd7 b4 61. axb4 Kb5 62. f6 Kxb4 63. Rd5 Ka4 64. f7 Kb4 65. f8=Q+ Ka4 66. Qf4# 1-0
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baselines"]
+[Black "clockwork-cached"]
+[Result "1-0"]
+[FEN "nqrbbnkr/pppppppp/8/8/8/8/PPPPPPPP/NQRBBNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "121"]
+
+1. Ne3 Ne6 2. Nb3 d6 3. c3 c5 4. Bc2 Nb6 5. Be4 Nf4 6. Kf1 e5 7. g3 Ne6 8. d3 Bc6 9. Nd2 d5 10. Bf3 Be7 11. Kg1 a5 12. Nf5 Bg5 13. h4 Bf6 14. e4 d4 15. Qc2 g6 16. Nh6+ Kf8 17. Ng4 Ba4 18. b3 dxc3 19. Qxc3 Nd7 20. bxa4 Qd6 21. Nc4 Qe7 22. Ngxe5 Nd4 23. Bg4 Bxe5 24. Nxe5 Nxe5 25. Bd1 Kg8 26. f4 Nef3+ 27. Bxf3 Nxf3+ 28. Kg2 Nxe1+ 29. Rhxe1 b6 30. Qe5 Qd7 31. Rb1 Qxa4 32. Rxb6 Qc2+ 33. Kh3 Qxd3 34. Rd6 Qa3 35. Red1 Rf8 36. Rd8 c4 37. R1d6 Qxa2 38. Rxf8+ Kxf8 39. Rd8# 1-0
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "clockwork-cached"]
+[Black "baselines"]
+[Result "0-1"]
+[FEN "nrbqkrnb/pppppppp/8/8/8/8/PPPPPPPP/NRBQKRNB w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "327"]
+
+1. Nf3 Nf6 2. Nb3 Nb6 3. Nbd4 c5 4. Nb3 d6 5. d4 c4 6. Na5 Bf5 7. O-O O-O 8. b3 c3 9. Bg5 Ne4 10. Nh4 Be6 11. Nf3 Nd5 12. Nc4 b5 13. Qd3 f5 14. Ne3 Nb4 15. Qd1 f4 16. d5 fxe3 17. dxe6 exf2+ 18. Rxf2 Nxf2 19. Kxf2 Nxa2 20. Ra1 h6 21. Rxa2 hxg5 22. Kg3 d5 23. Nxg5 Qd6+ 24. Kh3 Rf5 25. Qc1 Qe5 26. Kg4 Rb7 27. g3 Rf2 28. e4 d4 29. Qg1 Rd2 30. Qf1 Qf6 31. Qxf6 gxf6 32. e5 Rb6 33. exf6 Bxf6 34. h4 Bxg5 35. hxg5 d3 36. Be4 dxc2 37. Rxc2 Rxe6 38. Bf5 Re5 39. Rxc3 Rd4+ 40. Kh5 Rxf5 41. g4 Rff4 42. Rc8+ Kg7 43. Rc7 Kf8 44. Rc8+ Kf7 45. g6+ Kg7 46. Rc7 Rde4 47. Rxa7 Rxg4 48. Rxe7+ Rxe7 49. Kxg4 Kxg6 50. Kf3 Re1 51. b4 Kf5 52. Kf2 Re4 53. Kf3 Rxb4 54. Ke3 Rb2 55. Kd3 b4 56. Kd4 Rb1 57. Ke3 b3 58. Kd2 Ke4 59. Kc3 Ke3 60. Kc4 Kf4 61. Kc3 Ke3 62. Kc4 Ke4 63. Kc3 Kf5 64. Kd2 Re1 65. Kc3 Re3+ 66. Kb2 Ke5 67. Ka3 Kd5 68. Kb2 Kc4 69. Kc1 Kc3 70. Kd1 Re4 71. Kc1 Re1# 0-1
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "baselines"]
+[Black "clockwork-cached"]
+[Result "1/2-1/2"]
+[FEN "nrbqkrnb/pppppppp/8/8/8/8/PPPPPPPP/NRBQKRNB w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "200-ply limit"]
+[Chess960Position "327"]
+
+1. Nf3 Nf6 2. Nb3 Nb6 3. Nbd4 c5 4. Nb3 d6 5. d4 c4 6. Na5 Bf5 7. O-O O-O 8. b3 c3 9. Bg5 Ne4 10. Nh4 Be6 11. Nf3 Nd5 12. Nc4 b5 13. Qd3 f5 14. Ne3 Nb4 15. Qd1 f4 16. d5 fxe3 17. dxe6 exf2+ 18. Rxf2 Nxf2 19. Kxf2 Nxa2 20. Ra1 h6 21. Rxa2 hxg5 22. Kg3 d5 23. Nxg5 Qd6+ 24. Kh3 Rf5 25. Qc1 Qe5 26. Kg4 Rb7 27. g3 Rf2 28. e4 d4 29. Qg1 Rd2 30. Bf3 d3 31. Qb1 dxc2 32. Rxc2 g6 33. Rxd2 cxd2 34. Qd1 Qd4 35. Qc2 Qc3 36. Qxc3 Bxc3 37. Kf4 a5 38. e5 b4 39. h4 Rb5 40. Nf7 Kf8 41. g4 Rb6 42. Nd8 Rb5 43. Nf7 Rb6 44. Ng5 Kg7 45. h5 Rb5 46. Nf7 gxh5 47. gxh5 Kh7 48. Ke3 Rd5 49. h6 Rd4 50. Bd1 Rh4 51. Bc2+ Kg8 52. Bd1 Rh1 53. Bc2 Kf8 54. Ke4 Rh4+ 55. Ke3 Ke8 56. Bd1 Rh3+ 57. Ke4 Rh4+ 58. Ke3 Rh3+ 59. Ke4 Rh1 60. Bf3 Rh2 61. Bd1 Rh1 62. Bf3 Rh2 63. Bd1 Rh3 64. Bc2 Rh4+ 65. Kd3 Rh1 66. Ke4 Rh4+ 67. Kd3 Rh1 68. Ke4 Kf8 69. Kd5 Rh4 70. Bd1 Bd4 71. h7 Bxe5 72. Nxe5 Rxh7 73. Nc4 Rh1 74. Bf3 d1=Q+ 75. Bxd1 Rxd1+ 76. Kc5 Kg7 77. Nxa5 Kf6 78. Nc4 Rd3 79. Kxb4 Kxe6 80. Nb2 Rf3 81. Kc4 Kd6 82. b4 Rf4+ 83. Kc3 e5 84. b5 Rf3+ 85. Kb4 Rf4+ 86. Ka5 e4 87. b6 Rf2 88. Nd1 Rd2 89. Nc3 Kc6 90. Nxe4 Rb2 91. Nf6 Rxb6 92. Ka4 Rb5 93. Ng4 Rd5 94. Kb3 Rd4 95. Nf2 Kd5 96. Kc3 Rf4 97. Nd3 Rf3 98. Kd2 Kd4 99. Nc1 Kd5 100. Nd3 Kd4 1/2-1/2
+

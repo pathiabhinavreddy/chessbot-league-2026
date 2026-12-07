@@ -1,0 +1,12 @@
+test_all_starting_positions (__main__.Regressions.test_all_starting_positions) ... ok
+test_challenger_quiescence_mate_after_three_checks (__main__.Regressions.test_challenger_quiescence_mate_after_three_checks) ... ok
+test_challenger_threecheck_sign (__main__.Regressions.test_challenger_threecheck_sign) ... ok
+test_clockwork_actual_repetition (__main__.Regressions.test_clockwork_actual_repetition) ... ok
+test_deadlines_and_history (__main__.Regressions.test_deadlines_and_history) ... ok
+test_mates_captures_and_board_preservation (__main__.Regressions.test_mates_captures_and_board_preservation) ... ok
+test_variant_legality (__main__.Regressions.test_variant_legality) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.170s
+
+OK

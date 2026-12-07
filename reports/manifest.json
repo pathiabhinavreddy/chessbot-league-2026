@@ -1,0 +1,12 @@
+{
+  "clockwork": {
+    "bot_sha256": "f28a4a957afe9fcd39842d947e44f855309b011b7aee2d3d50403403ec62e367",
+    "zip_sha256": "c70a4c9687aacaa8342e77e0950ccbe7fc4321cf869a8dad269e1e7a25327654",
+    "bytes": 13914
+  },
+  "challenger": {
+    "bot_sha256": "94da66da83af26dc829f4c0813b653a8814f428f3e275de439d2dd4178be546f",
+    "zip_sha256": "bde1a517a50ad5e03ffba987eab4e7957e21761d475c358bc2e4a6f646f065e5",
+    "bytes": 30007
+  }
+}

@@ -1,0 +1,336 @@
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "qnnrkbbr/pppppppp/8/8/8/8/PPPPPPPP/QNNRKBBR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "14"]
+
+1. Nd3 Nd6 2. e3 Nc6 3. Nc3 Nc4 4. Ne5 N6xe5 5. Bxc4 Nxc4 6. Nd5 Nxe3 7. fxe3 Rc8 8. Nxe7 Bxe7 9. O-O-O f5 10. h3 Bd5 11. Rh2 Bxg2 12. Rxg2 Rg8 13. Bf2 Rh8 14. Rxg7 Rg8 15. Kb1 h5 16. Rxg8+ Bf8 17. Bh4 d5 18. d4 Kd7 19. Rg6 Ke8 20. Re6+ Kf7 21. Re8 Rxe8 22. Bg5 Be7 23. Rg1 Bxg5 24. Rxg5 Rxe3 25. Rxf5+ Ke8 26. Rxh5 Rxh3 27. Rxh3 Qc8 28. Rh8+ Kd7 29. Rxc8 Kxc8 30. b4 b5 31. Qc3 a6 32. Qc6 Kd8 33. Qxd5+ Ke8 34. Qxb5+ axb5 35. d5 Ke7 36. c3 Kd6 37. Kc2 Kxd5 38. Kd3 c5 39. a3 c4+ 40. Ke3 Ke5 41. Kf3 Kd5 42. Kf4 Ke6 43. Ke4 Kd6 44. Kd4 Ke6 45. Kc5 Ke5 46. Kxb5 Kd5 47. a4 Ke5 48. Kxc4 Ke4 49. b5 Ke5 50. b6 Ke4 51. b7 Ke3 52. b8=Q Ke2 53. Qh8 Kf3 54. Qg8 Ke3 55. Qh8 Kf3 56. Qg8 Ke3 57. Qh8 Kf3 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1-0"]
+[FEN "nrqkrnbb/pppppppp/8/8/8/8/PPPPPPPP/NRQKRNBB w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "335"]
+
+1. Ne3 Ne6 2. Nb3 Nb6 3. g4 Rf8 4. Rf1 Re8 5. Bxb7 Rxb7 6. Nf5 Rf8 7. Nxg7 Bxg7 8. Nc5 Nxc5 9. f4 Bxb2 10. Rxb2 Re8 11. Bxc5 Rf8 12. Bxb6 cxb6 13. c4 Qxc4 14. Qxc4 Re8 15. Rxb6 Rxb6 16. Qxf7 Bxf7 17. Rf3 Bxa2 18. Rc3 Rh8 19. h4 Rg8 20. Rc8+ Kxc8 21. g5 Rxg5 22. hxg5 Rb1+ 23. Kc2 Kd8 24. Kd3 a5 25. e4 a4 26. f5 a3 27. f6 exf6 28. gxf6 h5 29. e5 Bd5 30. Kd4 Ke8 31. Kxd5 a2 32. Kd6 a1=Q 33. d3 Qxe5+ 34. Kxe5 Kf8 35. d4 h4 36. d5 h3 37. d6 h2 38. Kf5 h1=Q 39. Ke5 Kg8 40. Kf5 Kh8 41. f7 Kh7 42. f8=Q Qa8 43. Qxa8 Kh6 44. Qh8# 1-0
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rknrbbqn/pppppppp/8/8/8/8/PPPPPPPP/RKNRBBQN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "842"]
+
+1. c3 f5 2. Nb3 b5 3. Nc5 Qxa2+ 4. Rxa2 Nf7 5. Nxd7+ Bxd7 6. f4 Re8 7. Rxa7 Rxa7 8. Qc5 Rd8 9. Qxf5 Bxf5+ 10. d3 Bxd3+ 11. exd3 Rxd3 12. Bxd3 Ncd6 13. Bxh7 Kc8 14. Rxd6 exd6 15. Bf5+ Kd8 16. Bc8 Kxc8 17. Bf2 Be7 18. Bxa7 c5 19. Ng3 g5 20. fxg5 Bxg5 21. b4 cxb4 22. cxb4 d5 23. Bd4 Nd6 24. h3 Ne4 25. Nf5 Bf4 26. Ng7 Kd7 27. g4 Kc6 28. Ne6 Bd6 29. Nf8 Bxf8 30. Bh8 Bxb4 31. Be5 Bd6 32. Bd4 b4 33. h4 b3 34. h5 Bc5 35. Be5 d4 36. h6 d3 37. h7 Kd7 38. h8=Q Kc6 39. Qg8 Kd7 40. Qxb3 Ke8 41. Qxd3 Kf8 42. Qxe4 Ke8 43. Bh8+ Be7 44. Qd5 Kf8 45. Bg7+ Kxg7 46. Qg8+ Kxg8 47. g5 Kf7 48. g6+ Kg7 49. Kc2 Kf6 50. g7 Kxg7 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "brknrbnq/pppppppp/8/8/8/8/PPPPPPPP/BRKNRBNQ w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "850"]
+
+1. g4 Nc6 2. Qxc6 Rd8 3. Qxd7+ Rxd7 4. Nh3 e5 5. Ne3 Rxd2 6. Nd1 Rxd1+ 7. Rxd1 Nf6 8. Nf4 exf4 9. Bh3 Bd6 10. Rxd6 cxd6 11. e4 Nxe4 12. Bg2 Nxf2 13. Bxb7+ Rxb7 14. Kd2 Nxg4 15. Kd3 Nxh2 16. Ke4 Rxb2+ 17. Kxf4 Rxb1 18. Bd4 Qg8 19. Bxa7 Qh8 20. a4 Qg8 21. a5 Qh8 22. a6 Qg8 23. Kg5 Qh8 24. Bd4 Qg8 25. a7 Qh8 26. c4 Qg8 27. Bxg7 Qxg7+ 28. Kh4 Kd8 29. Kh3 Ke8 30. Kxh2 Kf8 31. Kh3 Kg8 32. Kh4 Kh8 33. Kh3 Kg8 34. Kh4 Kh8 35. Kh3 Kg8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rbbnqkrn/pppppppp/8/8/8/8/PPPPPPPP/RBBNQKRN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "612"]
+
+1. Ng3 Ng6 2. f3 Nf4 3. Nh5 Nxh5 4. Rh1 Nf4 5. Rg1 Nxg2 6. Rxg2 Ne6 7. Rxg7 Rxg7 8. Qh4 c6 9. Qxh7 Rg6 10. Qxg6 fxg6 11. Kg2 Bxh2 12. Kxh2 d5 13. Ne3 Kg8 14. Nxd5 cxd5 15. e4 dxe4 16. fxe4 Nf4 17. d4 Kh8 18. Bxf4 Be6 19. Bb8 Rxb8 20. d5 Bxd5 21. exd5 Qd7 22. Kg3 Qxd5 23. Kh3 Qxa2 24. Bxa2 e5 25. Bd5 Kh7 26. Bxb7 Rxb7 27. Rxa7 Rxa7 28. c4 e4 29. b4 e3 30. c5 e2 31. Kh4 e1=Q+ 32. Kh3 Qxb4 33. c6 Kh8 34. Kg2 Kg8 35. Kg1 Kh8 36. Kg2 Kg8 37. Kg1 Kh8 38. Kg2 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "bnrbkqnr/pppppppp/8/8/8/8/PPPPPPPP/BNRBKQNR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "241"]
+
+1. Nf3 Nf6 2. Ne5 Rg8 3. Nxf7 Kxf7 4. Nc3 Nc6 5. Nd5 Nxd5 6. d4 Nxd4 7. Rg1 Nxe2 8. Qxe2 Ke8 9. Qxe7+ Bxe7 10. Rh1 Qxf2+ 11. Kxf2 Bd8 12. Kg3 Rh8 13. c4 Rg8 14. Bb3 Rh8 15. cxd5 Rg8 16. Rxc7 Bxc7+ 17. Kf2 Bxh2 18. Rxh2 Rh8 19. d6 Rg8 20. Bxg8 Kf8 21. Bxh7 Rc1 22. Bg8 Kxg8 23. Ke3 Rxa1 24. Kf4 Rxa2 25. Kg5 Rxb2 26. Kf4 b5 27. Kg5 Bxg2 28. Kf4 Kf8 29. Rh8+ Kf7 30. Ke5 g5 31. Rg8 Kxg8 32. Kd4 Kh8 33. Ke5 a5 34. Kd4 Rd2+ 35. Ke5 Rd5+ 36. Kf6 g4 37. Ke7 Rxd6 38. Kxd6 Bc6 39. Ke5 g3 40. Kd4 g2 41. Kc3 b4+ 42. Kb3 g1=Q 43. Kc4 Qb6 44. Kb3 Qd4 45. Ka2 Qc3 46. Kb1 d5 47. Ka2 d4 48. Kb1 d3 49. Ka2 d2 50. Kb1 d1=Q+ 51. Ka2 Kg8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rnkbrnbq/pppppppp/8/8/8/8/PPPPPPPP/RNKBRNBQ w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "669"]
+
+1. g4 b6 2. Qxa8 Ng6 3. Qxa7 Nc6 4. Qxc7+ Bxc7 5. Ne3 Be5 6. Nc3 Bxc3 7. dxc3 Nge5 8. h4 Rd8 9. Nf5 Nxg4 10. Nxg7 Qxg7 11. e4 Nxf2 12. Bxf2 Qxc3 13. bxc3 Rf8 14. Bxb6 f5 15. exf5 Bxa2 16. Rxa2 Rxf5 17. Rxe7 Nxe7 18. Ra7 Nd5 19. Rxd7 Kxd7 20. Bd8 Kxd8 21. Bg4 Nxc3 22. Bxf5 h5 23. Kd2 Nd5 24. c4 Ne7 25. Be4 Kd7 26. c5 Nc6 27. Bf5+ Ke7 28. Be4 Nd4 29. c6 Kd6 30. Bh7 Kxc6 31. Be4+ Kd6 32. Ke3 Ke5 33. Kd3 Nf5 34. Bxf5 Kxf5 35. Kd4 Kg4 36. Ke5 Kxh4 37. Kf4 Kh3 38. Ke5 h4 39. Kf4 Kg2 40. Ke5 h3 41. Kd5 h2 42. Kd4 h1=Q 43. Kd5 Kh3+ 44. Kc4 Qe4+ 45. Kb5 Qe8+ 46. Kc4 Qe5 47. Kb3 Qd4 48. Ka2 Qb4 49. Ka1 Qc3+ 50. Kb1 Kg4 51. Ka2 Kf4 52. Kb1 Ke4 53. Ka2 Kd4 54. Kb1 Qd2 55. Ka1 Qc3+ 56. Kb1 Qd2 57. Ka1 Qc1+ 58. Ka2 Qc3 59. Kb1 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "0-1"]
+[FEN "rbkqbrnn/pppppppp/8/8/8/8/PPPPPPPP/RBKQBRNN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "904"]
+
+1. Ng3 Ng6 2. Nf3 Nf6 3. Nf5 Rh8 4. Nxg7 Rg8 5. Nxe8 Rxe8 6. Nd4 Ne4 7. Ne6 dxe6 8. Rh1 Nxf2 9. Bxf2 Qxd2+ 10. Qxd2 Ne5 11. Bxa7 Bxa7 12. Qd8+ Rxd8 13. Rd1 Rxd1+ 14. Kxd1 O-O-O+ 15. Kc1 Be3# 0-1
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "0-1"]
+[FEN "nbbrknrq/pppppppp/8/8/8/8/PPPPPPPP/NBBRKNRQ w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "276"]
+
+1. Ne3 Ne6 2. Nb3 Nb6 3. c4 Nxc4 4. Nxc4 Rf8 5. Be4 Qg8 6. Bxh7 Qxh7 7. Ne5 Qxh2 8. Qxh2 Rh8 9. Qh7 Rxh7 10. Nxf7 Kxf7 11. d4 Nxd4 12. Nxd4 Rdh8 13. Ne6 Kxe6 14. Bf4 Rg8 15. Rd3 Rgh8 16. Bxc7 Bxc7 17. Rxd7 Kxd7 18. g4 Rg8 19. e4 Rgh8 20. b4 Rg8 21. a4 g5 22. b5 Be5 23. a5 Bc3+ 24. Ke2 Bxa5 25. Rc1 Rgh8 26. Rxc8 Rxc8 27. e5 Rc1 28. Ke3 Rh8 29. f4 gxf4+ 30. Kxf4 Rg8 31. g5 Rxg5 32. Kxg5 Rc4 33. Kg6 Rf4 34. Kg5 Bd2 35. Kh6 Ke8 36. e6 Kf8 37. Kh5 Rf5+ 38. Kh4 Rxb5 39. Kg3 a5 40. Kf3 a4 41. Ke2 Rd5 42. Kf3 b5 43. Ke4 Rc5 44. Kd4 Rc4+ 45. Kd3 Kg8 46. Kxd2 a3 47. Ke2 Re4+ 48. Kd3 Rxe6 49. Kc3 a2 50. Kb2 a1=Q+ 51. Kxa1 b4 52. Kb2 Re2+ 53. Kb3 Re4 54. Kc2 e5 55. Kd3 Rd4+ 56. Ke3 b3 57. Kf2 b2 58. Kg3 b1=Q 59. Kh3 Qh1+ 60. Kg3 Qh5 61. Kf2 Kh8 62. Kf1 Qf3+ 63. Kg1 Rg4+ 64. Kh2 Qg2# 0-1
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "brkbnqrn/pppppppp/8/8/8/8/PPPPPPPP/BRKBNQRN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "817"]
+
+1. Ng3 Ng6 2. Nd3 Nd6 3. Nc5 Ne5 4. Nxd7 Nxd7 5. e4 Ne5 6. Nh5 Nxe4 7. Nxg7 Rxg7 8. Rh1 Nxf2 9. Qxf2 Rxg2 10. Qxg2 Qh8 11. Qxb7+ Bxb7 12. Re1 f6 13. b4 Qg8 14. Bxe5 fxe5 15. Rxe5 Qxa2 16. Rxe7 Bxe7 17. Rb2 Qxb2+ 18. Kxb2 Bxb4 19. c3 Bxc3+ 20. Kxc3 Bd5 21. Kd4 Kd8 22. Kxd5 Ke8 23. d4 Kf8 24. h4 Kg8 25. h5 Kh8 26. h6 Kg8 27. Bg4 Kh8 28. Bf5 Kg8 29. Be6+ Kf8 30. Ke4 a5 31. d5 Rb4+ 32. Ke5 a4 33. Kf6 a3 34. Bf5 Kg8 35. Ke6 Kh8 36. Bd3 Kg8 37. Bf5 Kh8 38. Bd3 Kg8 39. Bf5 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "0-1"]
+[FEN "nbbnrkrq/pppppppp/8/8/8/8/PPPPPPPP/NBBNRKRQ w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "84"]
+
+1. Ne3 Nb6 2. Nb3 c5 3. Nxc5 Bxh2 4. Qxh2 Ne6 5. Nxe6+ dxe6 6. Qxh7 Qxh7 7. Nf5 a5 8. Nxg7 Kxg7 9. Rh1 Qxh1# 0-1
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "qnbnrbkr/pppppppp/8/8/8/8/PPPPPPPP/QNBNRBKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "6"]
+
+1. Ne3 Ne6 2. Nf5 Rd8 3. Nxg7 Kxg7 4. b3+ f6 5. Qxf6+ exf6 6. Nc3 c5 7. Nd5 Rg8 8. Nxf6 Kxf6 9. Rd1 Rxg2+ 10. Bxg2 Bg7 11. f4 Nxf4 12. Bxb7 Bxb7 13. Kf2 Ke7 14. Rde1 Bxh1 15. Rxh1 Qxh1 16. Kg3 Qxc1 17. Kxf4 Qxd2+ 18. Kf5 Qxe2 19. Kg5 Qxh2 20. Kf5 Qxc2+ 21. Kg4 Qxb3 22. axb3 Rh8 23. Kf3 d5 24. Ke3 Rg8 25. Kf3 Rh8 26. Ke3 Rg8 27. Kf3 Rh8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "nrnbqkbr/pppppppp/8/8/8/8/PPPPPPPP/NRNBQKBR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "157"]
+
+1. Nd3 Nd6 2. Ne5 Rc8 3. g4 Rb8 4. Nxf7 Kxf7 5. Kg2 Qf8 6. Kh3 Qe8 7. Kh4 Qf8 8. Kh5 c5 9. Kg5 Qe8 10. Kh5 Qf8 11. Kg5 Qe8 12. Kh5 Qf8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "nnbrqbkr/pppppppp/8/8/8/8/PPPPPPPP/NNBRQBKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "54"]
+
+1. Nc3 Nc6 2. Nd5 e6 3. Nxc7 Nxc7 4. Nb3 Be7 5. Nc5 Bxc5 6. e3 Bxe3 7. fxe3 Kf8 8. Kf2 Rg8 9. Kg3 Rh8 10. Kh4 Rg8 11. Kh5 Rh8 12. Kg5 Rg8 13. Kh5 Rh8 14. Kg5 Rg8 15. Kh5 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rbbnqkrn/pppppppp/8/8/8/8/PPPPPPPP/RBBNQKRN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "612"]
+
+1. Ng3 Ng6 2. Nh5 Rh8 3. Nxg7 Kxg7 4. Rh1 Qf8 5. Rg1 Rg8 6. Rh1 Rh8 7. Rg1 Rg8 8. Rh1 Rh8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rbqkbrnn/pppppppp/8/8/8/8/PPPPPPPP/RBQKBRNN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "888"]
+
+1. Ng3 Ng6 2. Nh5 Nh6 3. Nxg7 Rh8 4. Nxe8 Kxe8 5. e3 Rg8 6. d4 Rh8 7. Nh3 Rg8 8. Ng5 Rh8 9. Nxh7 e5 10. dxe5 Rxh7 11. Rh1 Nh8 12. Rg1 Ng6 13. Rh1 Nxe5 14. Rg1 Kf8 15. c3 Kg8 16. Bxh7+ Kxh7 17. Rh1 Qh8 18. Rg1 Qg8 19. Rh1 Qxg2 20. Rg1 Qxg1 21. Ke2 Qxe1+ 22. Kxe1 Kh8 23. h4 Kg8 24. Qc2 Kh8 25. Qh7+ Kxh7 26. Ke2 Kh8 27. Kd2 Kg8 28. Ke2 Kh8 29. Kd2 Kg8 30. Ke2 Kh8 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rbnqbknr/pppppppp/8/8/8/8/PPPPPPPP/RBNQBKNR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "520"]
+
+1. d4 Nh6 2. Nh3 c6 3. Ng5 Bxh2 4. Rxh2 b5 5. Rxh6 f5 6. Nxh7+ Rxh7 7. Rxh7 Kg8 8. Nd3 Kxh7 9. Ne5 Bf7 10. Nxf7 Qh8 11. Nxh8 Kxh8 12. Kg1 Kg8 13. Kh2 Kh8 14. c4 bxc4 15. Bxf5 Kg8 16. Bxd7 Kh8 17. Bxc8 Rxc8 18. Kh3 Kg8 19. Qc2 Kh8 20. Qxc4 Kh7 21. Qxc6 Rxc6 22. d5 Kh8 23. dxc6 e5 24. c7 g5 25. c8=Q+ Kh7 26. Qh8+ Kxh8 27. g4 e4 28. a4 Kg7 29. Kg3 Kf6 30. f4 gxf4+ 31. Kxf4 Kg7 32. Kxe4 Kf6 33. Kd5 a6 34. Kd6 Kg5 35. Ke7 Kxg4 36. Kf8 Kf5 37. b4 Ke4 38. Rd1 Kf5 39. Kg8 Kf4 40. Kh8 Kf5 41. Kg8 Kg6 42. Kh8 Kf5 43. Rd6 Ke4 44. Re6+ Kd4 45. Rxa6 Ke4 46. b5 Kd4 47. Kg8 Ke4 48. b6 Kd5 49. b7 Kd4 50. b8=Q Ke3 51. Kh8 Kxe2 52. Kg8 Kxe1 53. Kh8 Kd2 54. Kg8 Kd3 55. Kh8 Kd2 56. Kg8 Kd3 57. Kh8 Kd2 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rbbnqknr/pppppppp/8/8/8/8/PPPPPPPP/RBBNQKNR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "516"]
+
+1. Nh3 Nf6 2. Ng5 Ne6 3. Nxe6+ dxe6 4. Rg1 Qc6 5. g3 Qxc2 6. Bxc2 Rg8 7. Ne3 Rh8 8. Bxh7 Rxh7 9. g4 Rxh2 10. Rb1 c5 11. Nf5 exf5 12. gxf5 Bxf5 13. a4 Bxb1 14. Rxg7 Bf4 15. Rxf7+ Kxf7 16. Kg1 Bxd2 17. Bxd2 Rxf2 18. Kxf2 Rh8 19. Qxb1 Rg8 20. Kf3 Rh8 21. Kf4 Rg8 22. Kf5 Rh8 23. Kg5 Rg8+ 24. Kf4 Rh8 25. Kg5 Rg8+ 26. Kf4 Rh8 27. Qf5 Rg8 28. Qxf6+ exf6 29. Ke4 Rh8 30. b4 cxb4 31. Bxb4 Rg8 32. a5 Rh8 33. e3 Rg8 34. Bd6 Rh8 35. Kd4 Rg8 36. Bf8 Rxf8 37. e4 Rd8+ 38. Kc4 Ke6 39. Kb4 Rh8 40. Kc4 Rh3 41. Kc5 Kf7 42. Kd5 Kg8 43. Kc5 Kh8 44. Kd5 Rh5+ 45. Ke6 Re5+ 46. Kxf6 Rxe4 47. Kf5 Rd4 48. Ke5 Rd2 49. Kf4 b5 50. a6 b4 51. Ke3 Rd5 52. Ke4 Rd2 53. Ke3 Rd5 54. Ke4 Rd2 55. Ke3 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rknqrbbn/pppppppp/8/8/8/8/PPPPPPPP/RKNQRBBN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "830"]
+
+1. Ng3 Ng6 2. Nd3 Nd6 3. f4 b5 4. Bxa7+ Kxa7 5. Nh5 Kb8 6. Nxg7 Bxg7 7. Ne5 Nxe5 8. fxe5 Bxe5 9. Qc1 Bxh2 10. g4 Be5 11. Bg2 Bxb2 12. Qxb2 Rxa2 13. Kxa2 Rf8 14. Qxb5+ Nxb5 15. Ba8 Kxa8 16. Kb3+ Kb8 17. Kc4 Re8 18. Kxb5 Rf8 19. Ka6 c5 20. Reb1+ Kc8 21. Ka7 Re8 22. Ka8 Rf8 23. Ka7 Re8 24. Ka8 Qc7 25. Ra7 Qxa7+ 26. Kxa7 e5 27. Ka8 d5 28. Ka7 Kd7 29. Kb7 Rf8 30. Rb6 Re8 31. Ka6 e4 32. Rb8 Rxb8 33. g5 Rf8 34. Kb7 Re8 35. Ka7 d4 36. Kb6 Rf8 37. Kxc5 Re8 38. Kxd4 Rf8 39. Kxe4 Re8+ 40. Kd3 Rxe2 41. Kxe2 Ke6 42. d4 f5 43. c4 f4 44. c5 Bf7 45. c6 Kd5 46. Kf3 Kxc6 47. Kxf4 Bg8 48. Ke4 Bd5+ 49. Kf5 Kd6 50. Kf6 Kd7 51. Kg7 Ke8 52. Kxh7 Kf8 53. g6 Ke7 54. g7 Ke8 55. Kg6 Kd8 56. Kf5 Ke8 57. g8=Q+ Bxg8 58. Kg6 Bh7+ 59. Kxh7 Ke7 60. d5 Kf8 61. d6 Ke8 62. Kg6 Kd7 63. Kh7 Kxd6 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "qbbnrnkr/pppppppp/8/8/8/8/PPPPPPPP/QBBNRNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "100"]
+
+1. Ng3 Ng6 2. Nh5 Kf8 3. Nxg7 Kxg7 4. e3 Rhg8 5. Kf1 Rh8 6. Rg1 Ne6 7. Rh1 Rd8 8. Rg1 Ngf4 9. exf4 Nxf4 10. f3 Nxg2 11. Kxg2 Rhg8 12. Rxe7 Rh8 13. Rxf7+ Kxf7 14. Kh3 Rhg8 15. Rxg8 Kxg8 16. b4 Kf8 17. Kh4 d5 18. Kh5 Kg8 19. Kh6 Kf8 20. Kxh7 Ke8 21. Kh8 Kf8 22. Kh7 Ke8 23. Kh8 Kf8 24. Kh7 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rkqnrbbn/pppppppp/8/8/8/8/PPPPPPPP/RKQNRBBN w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "814"]
+
+1. Ng3 Ng6 2. Nh5 Ne6 3. Ng3 Rd8 4. Nh5 Re8 5. Nxg7 Nxg7 6. Ne3 Rd8 7. Nf5 Nxf5 8. Rd1 Ne5 9. Re1 Bg7 10. g4 Nxg4 11. Rd1 Nxh2 12. Bxh2 Bxb2 13. Kxb2 Rf8 14. Bxc7+ Qxc7 15. Kb3 Qxc2+ 16. Qxc2 Re8 17. Qxf5 Rf8 18. Qxh7 Bxh7 19. Kc4 Rh8 20. Kd5 Rg8 21. Ke5 Rh8 22. Kd5 Rg8 23. Ke5 Rh8 24. Kd5 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "qnnrbbkr/pppppppp/8/8/8/8/PPPPPPPP/QNNRBBKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "10"]
+
+1. Nd3 Nd6 2. Ne5 Rc8 3. Nxf7 Kxf7 4. b4 Rg8 5. Qxg7+ Rxg7 6. Rc1 Rxg2+ 7. Bxg2 Nc6 8. Bxc6 dxc6 9. Nc3 Bg7 10. Nd5 e5 11. Nxc7 Rxc7 12. Kg2 Bd7 13. Kg3 Qh8 14. Kh4 Qg8 15. Rg1 Qh8 16. Rxg7+ Qxg7 17. Kh5 Qh8 18. Kh6 Qg8 19. Kh5 Qh8 20. h4 Qg8 21. Kh6 Qh8 22. Kh5 Qg8 23. Kh6 Qh8 24. Kh5 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rknbbnrq/pppppppp/8/8/8/8/PPPPPPPP/RKNBBNRQ w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "761"]
+
+1. Ne3 Ne6 2. Nd3 Nd6 3. Nf5 Nxf5 4. h3 Rf8 5. Ne5 Qg8 6. Nxf7 Bxf7 7. Qh2 Qh8 8. Qxc7+ Bxc7 9. Rh1 Qg8 10. Rh2 Bxh2 11. Kc1 Qh8 12. Kb1 Qg8 13. Kc1 Qh8 14. Kb1 Qg8 15. Kc1 1/2-1/2
+
+[Event "Offline TD self-play"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "TD learner"]
+[Black "TD learner"]
+[Result "1/2-1/2"]
+[FEN "rknqbbnr/pppppppp/8/8/8/8/PPPPPPPP/RKNQBBNR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Chess960Position "730"]
+
+1. Nh3 Nh6 2. a4 Nd6 3. Ng5 Rg8 4. Nxh7 Rh8 5. Nxf8 Rxf8 6. Nd3 Rh8 7. Ne5 Rg8 8. Nxf7 Bxf7 9. d4 Rh8 10. Rg1 Rg8 11. Rh1 Rh8 12. Rg1 Rg8 13. d5 Bxd5 14. Qxd5 Rh8 15. g4 Nxg4 16. Rxg4 Rxh2 17. Qxd6 exd6 18. Rxg7 Rxf2 19. Bxf2 Qh8 20. Bxa7+ Rxa7 21. Rxd7 Rxa4 22. Rxa4 Qxb2+ 23. Kxb2 b5 24. Rxc7 bxa4 25. Rd7 d5 26. Rxd5 Kb7 27. Rd8 Kc7 28. Rh8 Kd7 29. Rg8 Ke6 30. Rh8 Ke5 31. Rg8 Kd5 32. Rd8+ Ke5 33. c4 Kf5 34. Rh8 Ke5 35. Rg8 Ke4 36. c5 Ke5 37. Rh8 Kd5 38. Rg8 Kxc5 39. e4 Kd6 40. Rh8 Ke5 41. Rg8 Kxe4 42. Rg4+ Ke5 43. Rxa4 Ke6 44. Ra8 Ke5 45. Re8+ Kd5 46. Rh8 Ke5 47. Re8+ Kd5 48. Bd3 Kd4 49. Kc2 Kc5 50. Re6 Kd5 51. Re8 Kc5 52. Re6 Kd5 53. Bf5 Kc4 54. Re5 Kd4 55. Re4+ Kd5 56. Kd3 Kc6 57. Rc4+ Kd5 58. Re4 Kc6 59. Rc4+ Kd5 60. Bd7 Kd6 61. Be8 Ke7 62. Bf7 Kxf7 63. Re4 Kg6 64. Re7 Kf6 65. Rd7 Kf5 66. Re7 Kf6 67. Rd7 Kf5 68. Re7 Kf6 1/2-1/2
+

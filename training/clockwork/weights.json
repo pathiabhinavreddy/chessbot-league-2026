@@ -1,0 +1,19 @@
+{
+  "algorithm": "on-policy semi-gradient TD(0)",
+  "seed": 20261205,
+  "games": 24,
+  "seconds_per_move": 0.015,
+  "epsilon": 0.1,
+  "learning_rate": 8.0,
+  "initial": [
+    18.0,
+    8.0,
+    5.0
+  ],
+  "learned": [
+    15.76995717,
+    10.00924644,
+    4.61588474
+  ],
+  "note": "Short experimental run. Strength must be evaluated on held-out games."
+}

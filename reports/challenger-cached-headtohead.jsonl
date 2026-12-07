@@ -1,0 +1,4 @@
+{"bot": "challenger-cached", "opponent": "work/baselines/challenger.py", "position": 121, "white": true, "budget": 0.25, "score": 0.0, "result": "0-1", "reason": "checkmate", "plies": 108, "error": "", "max_seconds": 0.18397158395964652}
+{"bot": "challenger-cached", "opponent": "work/baselines/challenger.py", "position": 121, "white": false, "budget": 0.25, "score": 0.0, "result": "1-0", "reason": "checkmate", "plies": 117, "error": "", "max_seconds": 0.1841033750679344}
+{"bot": "challenger-cached", "opponent": "work/baselines/challenger.py", "position": 327, "white": true, "budget": 0.25, "score": 0.5, "result": "1/2-1/2", "reason": "stalemate", "plies": 153, "error": "", "max_seconds": 0.1841015830868855}
+{"bot": "challenger-cached", "opponent": "work/baselines/challenger.py", "position": 327, "white": false, "budget": 0.25, "score": 0.0, "result": "1-0", "reason": "checkmate", "plies": 131, "error": "", "max_seconds": 0.18428970803506672}

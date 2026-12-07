@@ -1,0 +1,60 @@
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "final-headtohead"]
+[Black "challenger"]
+[Result "1-0"]
+[FEN "nqrbbnkr/pppppppp/8/8/8/8/PPPPPPPP/NQRBBNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "121"]
+
+1. Nb3 Nb6 2. Ne3 c5 3. g3 e5 4. c4 Ng6 5. d3 d6 6. Na5 Qc7 7. Nd5 Nxd5 8. cxd5 Bg5 9. e3 Ne7 10. f4 Bh6 11. Bf3 exf4 12. gxf4 Qd7 13. h4 Qf5 14. Nxb7 Qg6+ 15. Kf1 Rb8 16. Rg1 Qf6 17. Bc3 Qxh4 18. Nxd6 Qh3+ 19. Ke2 Ng6 20. Rh1 Qd7 21. Rxh6 gxh6 22. Bxh8 Kxh8 23. Nxe8 Rxe8 24. Kf2 Qh3 25. Rh1 Qf5 26. Rh5 Qf6 27. Qc1 Nh4 28. Qc3 Qxc3 29. bxc3 Nxf3 30. Kxf3 Kg7 31. a4 Kg6 32. Re5 Rxe5 33. fxe5 Kf5 34. d6 Ke6 35. d4 cxd4 36. exd4 h5 37. d5+ Kd7 38. c4 f6 39. exf6 Kxd6 40. c5+ Kd7 41. c6+ Kd6 42. f7 Kxd5 43. c7 Kd4 44. f8=Q a5 45. Qf5 h4 46. c8=Q h3 47. Qcc5# 1-0
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "challenger"]
+[Black "final-headtohead"]
+[Result "1-0"]
+[FEN "nqrbbnkr/pppppppp/8/8/8/8/PPPPPPPP/NQRBBNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "121"]
+
+1. Nb3 Ne6 2. e4 Nb6 3. Ne3 c5 4. d3 c4 5. dxc4 Nxc4 6. Nf5 Qe5 7. c3 Qf4 8. Bf3 d6 9. Qc2 Bc6 10. Rd1 b5 11. Nbd4 Nxd4 12. cxd4 e6 13. Ng3 Qh6 14. h3 Bg5 15. d5 Bd7 16. Qc3 e5 17. Nf5 Bxf5 18. exf5 Qh4 19. g3 Qh6 20. b3 Nb6 21. Qa5 Qf6 22. g4 Rc2 23. Qxa7 Nc8 24. Qd7 Qe7 25. Qxe7 Nxe7 26. Bb4 Nc8 27. a3 Rb2 28. Rd3 Bf4 29. Rc3 O-O 30. Rd3 g5 31. O-O f6 32. Re1 h6 33. Be4 Kg7 34. Rc3 Kg8 35. Rf3 Bd2 36. Re2 Bxb4 37. Rxb2 Bxa3 38. Ra2 Bc5 39. b4 Bb6 40. Ra6 Bd4 41. Ra5 Na7 42. Rfa3 Rf7 43. Bd3 Rb7 44. Ra6 Rd7 45. R3a5 Kf7 46. Bxb5 Nxb5 47. Rxb5 e4 48. Rb8 Ba7 49. Rh8 Bd4 50. Rh7+ Ke8 51. Ra8+ Rd8 52. Rh8+ Ke7 53. Rhxd8 h5 54. Rh8 Bxf2+ 55. Kg2 Be1 56. Rh7# 1-0
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "final-headtohead"]
+[Black "challenger"]
+[Result "0-1"]
+[FEN "nrbqkrnb/pppppppp/8/8/8/8/PPPPPPPP/NRBQKRNB w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "327"]
+
+1. Nf3 Nb6 2. Nb3 Nf6 3. d3 d5 4. Ne5 O-O 5. Nd4 Ng4 6. Bf4 g5 7. Nxg4 Bxg4 8. Be3 e5 9. Nf3 Bf6 10. h3 Be6 11. Bc5 Re8 12. g4 d4 13. b3 Qd7 14. Bg2 Qb5 15. b4 Bxa2 16. Ra1 Qa4 17. b5 Nd7 18. c4 Qxd1+ 19. Kxd1 Bb3+ 20. Ke1 Nxc5 21. Rxa7 e4 22. dxe4 Nxe4 23. b6 d3 24. bxc7 Bc3+ 25. Nd2 Bxd2# 0-1
+
+[Event "Chessbot League"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "challenger"]
+[Black "final-headtohead"]
+[Result "1-0"]
+[FEN "nrbqkrnb/pppppppp/8/8/8/8/PPPPPPPP/NRBQKRNB w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+[Termination "checkmate"]
+[Chess960Position "327"]
+
+1. Nb3 Nf6 2. Nf3 Nb6 3. O-O Ne4 4. d3 Nd6 5. e4 O-O 6. Nfd2 g6 7. Qf3 Bf6 8. d4 e5 9. dxe5 Bxe5 10. g3 f5 11. Nc5 fxe4 12. Qb3+ Kh8 13. Ncxe4 a5 14. Nxd6 Bxd6 15. Bf3 Bc5 16. Qc3+ Rf6 17. Qxc5 a4 18. Qd4 d5 19. Ne4 Kg7 20. Bf4 Bf5 21. Bxc7 Qxc7 22. Qxf6+ Kg8 23. Nd2 Qxc2 24. Rfd1 Qc5 25. Rbc1 Nd7 26. Rxc5 Nxf6 27. Bxd5+ Nxd5 28. Rxd5 Be6 29. Rd4 b5 30. b3 a3 31. Ne4 h5 32. Ng5 Re8 33. Nxe6 Rxe6 34. Rd7 Re2 35. Ra7 Re8 36. Rxa3 b4 37. Ra6 Kh7 38. Rd7+ Kh6 39. Rdd6 Re1+ 40. Kg2 Kg7 41. Rxg6+ Kf7 42. Rgf6+ Kg8 43. Rf4 Kh8 44. Ra7 Kg8 45. Rxb4 Kf8 46. Rb5 Re7 47. Rf5+ Ke8 48. Rxe7+ Kxe7 49. Kf3 h4 50. gxh4 Ke6 51. Ke4 Kd6 52. h5 Kc7 53. h6 Kb7 54. h7 Kb6 55. h8=Q Kb7 56. Rf7+ Kb6 57. Qd4+ Kb5 58. Rb7+ Ka6 59. Qa7# 1-0
+

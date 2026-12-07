@@ -1,0 +1,4 @@
+{"bot": "clockwork-rl", "opponent": "outputs/improved/clockwork/bot.py", "position": 121, "white": true, "budget": 0.25, "score": 1.0, "result": "1-0", "reason": "checkmate", "plies": 105, "error": "", "max_seconds": 0.2697299999417737}
+{"bot": "clockwork-rl", "opponent": "outputs/improved/clockwork/bot.py", "position": 121, "white": false, "budget": 0.25, "score": 1.0, "result": "0-1", "reason": "timeout (White)", "plies": 188, "error": "no move within 0.30s", "max_seconds": 0.23395070794504136}
+{"bot": "clockwork-rl", "opponent": "outputs/improved/clockwork/bot.py", "position": 327, "white": true, "budget": 0.25, "score": 1.0, "result": "1-0", "reason": "checkmate", "plies": 109, "error": "", "max_seconds": 0.2581821249332279}
+{"bot": "clockwork-rl", "opponent": "outputs/improved/clockwork/bot.py", "position": 327, "white": false, "budget": 0.25, "score": 1.0, "result": "0-1", "reason": "checkmate", "plies": 130, "error": "", "max_seconds": 0.21370241697877645}

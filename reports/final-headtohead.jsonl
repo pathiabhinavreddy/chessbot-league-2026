@@ -1,0 +1,4 @@
+{"bot": "final-headtohead", "opponent": "challenger/bot.py", "position": 121, "white": true, "budget": 0.25, "score": 1.0, "result": "1-0", "reason": "checkmate", "plies": 93, "error": "", "max_seconds": 0.17585541598964483}
+{"bot": "final-headtohead", "opponent": "challenger/bot.py", "position": 121, "white": false, "budget": 0.25, "score": 0.0, "result": "1-0", "reason": "checkmate", "plies": 111, "error": "", "max_seconds": 0.17656120797619224}
+{"bot": "final-headtohead", "opponent": "challenger/bot.py", "position": 327, "white": true, "budget": 0.25, "score": 0.0, "result": "0-1", "reason": "checkmate", "plies": 50, "error": "", "max_seconds": 0.17585766699630767}
+{"bot": "final-headtohead", "opponent": "challenger/bot.py", "position": 327, "white": false, "budget": 0.25, "score": 0.0, "result": "1-0", "reason": "checkmate", "plies": 117, "error": "", "max_seconds": 0.21804354107007384}
